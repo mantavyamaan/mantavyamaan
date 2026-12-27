@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/mantavyamaan">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=00D9F5&center=true&vCenter=true&width=720&lines=Building+the+decision+layer+for+LLM+systems;Routing+%C2%B7+Evaluation+%C2%B7+Agent+Orchestration;65%25+faster+LLM+routing+in+Neural+Gateway;Mathematics+%40+IIT+Bombay+%E2%80%94+graduating+2027;Open+to+remote+AI%2FML+internships+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=00D9F5&center=true&vCenter=true&width=720&lines=Building+the+decision+layer+for+LLM+systems;Routing+%C2%B7+Evaluation+%C2%B7+Agent+Orchestration;85%25+faster+model+scoring+in+Neural+Gateway;Mathematics+%40+IIT+Bombay+%E2%80%94+graduating+2027;Open+to+remote+AI%2FML+internships+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 </p>
 
@@ -49,9 +49,9 @@ class Mantavya:
 <td width="50%" valign="top">
 
 #### ⚡ [Neural Gateway](https://github.com/mantavyamaan/Neural-Gateway)
-LLM routing control plane — scores models on quality, cost, latency and reliability, reduces to a **Pareto frontier**, and uses **Thompson sampling** to decide, abstaining when no model clearly wins.
+LLM routing control plane — scores models on quality, cost, latency and reliability, reduces to a **Pareto frontier**, and uses **Thompson sampling** to decide, flagging its pick for a person to check when no model clearly wins.
 
-`65% lower latency` `6,000+ labeled prompts` `live OpenRouter sync`
+`85% faster scoring` `6,000+ labeled prompts` `live OpenRouter sync`
 
 <a href="https://mantavyamaan.github.io/Neural-Gateway/demo"><img src="https://img.shields.io/badge/Live_Demo-00D9F5?style=flat-square&logo=vercel&logoColor=black" alt="demo"/></a>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
